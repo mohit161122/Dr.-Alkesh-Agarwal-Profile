@@ -40,7 +40,7 @@ const journalPapers = [
 
   {
     id: 22, acronym: "IET ",
-    publisher: "Wiley",
+    publisher: "",
     journal: "IET Electrical Systems in Transportation",
     authors: "Dharmendra Prakash, Alkesh Agrawal, Saifullah Khalid, Dinesh Kumar Nishad, Priyanka Sahani",
     title: "A Hybrid Machine Learning Framework for UAV Battery Performance Optimisation: Integrating Supervised Learning and Deep Q-Networks",
