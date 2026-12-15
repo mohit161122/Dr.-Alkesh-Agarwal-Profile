@@ -23,6 +23,7 @@ import page17 from './assets/page17.png';
 import page19 from './assets/page19.png';
 import page20 from './assets/page20.png';
 import page21 from './assets/page21.png';
+import page22 from './assets/page22.png';
 
 // Book images
 import book1 from './assets/book1.png';
@@ -34,8 +35,21 @@ import book6 from './assets/book6.png';
 
 
 
+
 const journalPapers = [
 
+  {
+    id: 22, acronym: "IET EST",
+    publisher: "Wiley",
+    journal: "IET Electrical Systems in Transportation",
+    authors: "Dharmendra Prakash, Alkesh Agrawal, Saifullah Khalid, Dinesh Kumar Nishad, Priyanka Sahani",
+    title: "A Hybrid Machine Learning Framework for UAV Battery Performance Optimisation: Integrating Supervised Learning and Deep Q-Networks",
+    source: "IET Electrical Systems in Transportation, 2026, 1182120, 17 pages.",
+    indexing: "",
+    issn_isbn: "",
+    doi_url: "https://doi.org/10.1049/els2/1182120",
+    image: page22,
+  },
   {
     id: 20, acronym: "IJASS",
     publisher: "Springer Nature",
@@ -58,6 +72,8 @@ const journalPapers = [
     doi_url: "http://dx.doi.org/10.2528/PIERM26060806",
     image: page21,
   },
+
+
   {
     id: 19, acronym: "IJIRA",
     publisher: "Springer Nature",
