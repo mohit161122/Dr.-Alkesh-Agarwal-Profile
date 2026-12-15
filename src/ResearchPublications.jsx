@@ -39,7 +39,7 @@ import book6 from './assets/book6.png';
 const journalPapers = [
 
   {
-    id: 22, acronym: "IET EST",
+    id: 22, acronym: "IET ",
     publisher: "Wiley",
     journal: "IET Electrical Systems in Transportation",
     authors: "Dharmendra Prakash, Alkesh Agrawal, Saifullah Khalid, Dinesh Kumar Nishad, Priyanka Sahani",
