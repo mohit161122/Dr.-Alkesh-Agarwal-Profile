@@ -69,6 +69,11 @@ const Footer = ({ setActiveTab, setPatentView }) => {
                 </a>
               </li>
               <li>
+                <a href="#linkedin-posts" onClick={(e) => handleFooterLinkClick(e, 'LinkedIn Posts')}>
+                  LinkedIn Posts
+                </a>
+              </li>
+              <li>
                 <a href="#awards" onClick={(e) => handleFooterLinkClick(e, 'Awards')}>
                   Awards
                 </a>

@@ -13,6 +13,7 @@ const Navbar = ({ activeTab, setActiveTab }) => {
     { id: 'Skills', label: 'Skills' },
     { id: 'Images', label: 'Gallery' },
     { id: 'Media', label: 'Media' },
+    { id: 'LinkedIn Posts', label: 'LinkedIn Posts' },
     { id: 'Contact', label: 'Contact' }
   ];
 

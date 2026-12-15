@@ -9,6 +9,7 @@ import Patents from './components/Patents';
 import Reviewer from './components/Reviewer';
 import Skills from './components/Skills';
 import Contact from './components/Contact';
+import LinkedInPosts from './components/LinkedInPosts';
 import Footer from './components/Footer';
 import './App.css';
 
@@ -27,6 +28,8 @@ function App() {
         return <Gallery />;
       case 'Media':
         return <Media />;
+      case 'LinkedIn Posts':
+        return <LinkedInPosts />;
       case 'Awards':
         return <Awards />;
       case 'Patents':

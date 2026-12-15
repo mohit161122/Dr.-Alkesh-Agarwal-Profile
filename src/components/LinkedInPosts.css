@@ -1,0 +1,193 @@
+.linkedin-posts-page {
+  padding-top: 110px;
+}
+
+.linkedin-posts-header {
+  max-width: 760px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.linkedin-posts-label {
+  display: inline-block;
+  margin: 0 0 14px;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.linkedin-posts-header .page-title {
+  margin-bottom: 20px;
+}
+
+.linkedin-posts-intro {
+  max-width: 540px;
+  margin: 0 auto;
+  color: var(--text-sub);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.linkedin-posts-page .award-list-section {
+  max-width: 1200px;
+}
+
+.linkedin-posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  align-items: start;
+  gap: 24px;
+}
+
+.linkedin-post-card {
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 22px;
+  background: linear-gradient(155deg, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.98));
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.24);
+  transition: transform 220ms ease, border-color 220ms ease, box-shadow 220ms ease;
+}
+
+.linkedin-post-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(139, 92, 246, 0.7);
+  box-shadow: 0 24px 54px rgba(0, 0, 0, 0.34), 0 0 28px rgba(139, 92, 246, 0.12);
+}
+
+.linkedin-post-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 18px;
+}
+
+.linkedin-post-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #bfdbfe;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.linkedin-post-badge::before {
+  content: "in";
+  display: inline-grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 5px;
+  background: #0a66c2;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  text-transform: lowercase;
+}
+
+.linkedin-post-number {
+  color: rgba(148, 163, 184, 0.72);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+}
+
+.linkedin-post-image-link {
+  display: flex;
+  aspect-ratio: 4 / 3;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 12px;
+  background: #f8fafc;
+}
+
+.linkedin-post-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 300ms ease;
+}
+
+.linkedin-post-card:hover .linkedin-post-image {
+  transform: scale(1.025);
+}
+
+.linkedin-post-meta {
+  display: flex;
+  min-height: 144px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 20px;
+}
+
+.linkedin-post-meta h2 {
+  margin: 0;
+  color: var(--text-main);
+  font-size: 1.08rem;
+  line-height: 1.5;
+}
+
+.linkedin-post-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  color: #bfdbfe;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.linkedin-post-link:hover {
+  color: #fff;
+}
+
+.linkedin-post-link span {
+  font-size: 1.05rem;
+  transition: transform 180ms ease;
+}
+
+.linkedin-post-link:hover span {
+  transform: translate(2px, -2px);
+}
+
+.linkedin-post-image-link:focus-visible,
+.linkedin-post-link:focus-visible {
+  outline: 3px solid #a78bfa;
+  outline-offset: 4px;
+}
+
+@media (max-width: 720px) {
+  .linkedin-posts-page {
+    padding-top: 100px;
+  }
+
+  .linkedin-posts-header {
+    margin-bottom: 36px;
+  }
+
+  .linkedin-posts-page .award-list-section {
+    padding: 0;
+  }
+
+  .linkedin-posts-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .linkedin-post-card,
+  .linkedin-post-image,
+  .linkedin-post-link span {
+    transition: none;
+  }
+}

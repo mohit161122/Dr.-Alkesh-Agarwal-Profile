@@ -132,6 +132,15 @@ const ukPatents = [
  
 ];
 
+const designPatents = [
+  {
+    id: 1,
+    title: "IoT Based Garbage Bin with Alert",
+    number: "515230-001",
+    date: "08-10-2026"
+  }
+];
+
 const Patents = ({ defaultTab = 'indian' }) => {
   const [activeTab, setActiveTab] = useState(defaultTab);
 
@@ -166,8 +175,13 @@ const Patents = ({ defaultTab = 'indian' }) => {
            Indian Patents ({indianPatents.length})
         </button>
 
+        <button 
+          className={`patent-tab-btn ${activeTab === 'design' ? 'active' : ''}`}
+          onClick={() => setActiveTab('design')}
+        >
+           Design Patents Granted ({designPatents.length})
+        </button>
 
-       
 
       </div>
 
@@ -266,6 +280,33 @@ const Patents = ({ defaultTab = 'indian' }) => {
                       }}
                     />
                   )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {activeTab === 'design' && (
+        <div className="patent-list-section">
+          <div className="patent-grid-box">
+            {designPatents.map((patent) => (
+              <div key={patent.id} className="patent-box-card">
+                <div className="patent-box-header">
+                  <span className="patent-badge">Design Patent</span>
+                  <span className="patent-count">#{patent.id}</span>
+                </div>
+                <h3 className="patent-box-title">{patent.title}</h3>
+                <div className="patent-box-divider"></div>
+                <div className="patent-box-details">
+                  <div className="detail-item">
+                    <span className="detail-label">Design No.</span>
+                    <span className="detail-text">{patent.number}</span>
+                  </div>
+                  <div className="detail-item">
+                    <span className="detail-label">Date</span>
+                    <span className="detail-text">{patent.date}</span>
+                  </div>
                 </div>
               </div>
             ))}
