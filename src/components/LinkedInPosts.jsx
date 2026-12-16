@@ -35,31 +35,31 @@ const linkedInPosts = [
   },
   {
     id: 4,
-    title: '4.	Research Publication in WoS-SCI: Progress In Electromagnetics Research M, Vol. 139, 104-114, 2026. ',
+    title: 'Research Publication in WoS-SCI: Progress In Electromagnetics Research M, Vol. 139, 104-114, 2026. ',
     image: linkedInPostImage4,
     url: 'https://www.linkedin.com/posts/dr-alkesh-agrawal-0050a9172_i-am-delighted-to-share-that-on-teachers-share-7502054527366225920-bTkA/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACjyxsUBfA5NivwsczNDqZ4u31fv0Y2FwSQ'
   },
   {
     id: 5,
-    title: '5.	Antenna Design-Patent-Publication in WoS-SCI: Progress In Electromagnetics Research M.',
+    title: 'Antenna Design-Patent-Publication in WoS-SCI: Progress In Electromagnetics Research M.',
     image: linkedInPostImage5,
     url: 'https://www.linkedin.com/posts/dr-alkesh-agrawal-0050a9172_i-am-delighted-to-share-research-work-antenna-share-7407439787433000961-ca41?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACjyxsUBfA5NivwsczNDqZ4u31fv0Y2FwSQ&utm_campaign=whatsapp'
   },
   {
     id: 6,
-    title: '6.	Research Publication in Scopus: International Journal of Microwave and Optical Technology, Vol. 21, No. 4, July 2026.',
+    title: 'Research Publication in Scopus: International Journal of Microwave and Optical Technology, Vol. 21, No. 4, July 2026.',
     image: linkedInPostImage6,
     url: 'https://www.linkedin.com/posts/dr-alkesh-agrawal-0050a9172_i-am-delighted-to-share-my-research-publication-share-7479919758226886657-b-y-/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACjyxsUBfA5NivwsczNDqZ4u31fv0Y2FwSQ'
   },
   {
     id: 7,
-    title: '7.	Silver Jubilee Reunion- B.Tech. Batch 2001; April 11, 2026.',
+    title: 'Silver Jubilee Reunion- B.Tech. Batch 2001; April 11, 2026.',
     image: linkedInPostImage7,
     url: 'https://www.linkedin.com/posts/dr-alkesh-agrawal-0050a9172_silver-jubilee-reunion-btech-batch-2001-ugcPost-7449720253728837632-AVBf/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACjyxsUBfA5NivwsczNDqZ4u31fv0Y2FwSQ'
   },
   {
     id: 8,
-    title: '8.	Launch of Two Academic Journals, Creating a History and Marking a Milestone in SRMU’s Research Journey as Editor of the Journal.',
+    title: 'Launch of Two Academic Journals, Creating a History and Marking a Milestone in SRMU’s Research Journey as Editor of the Journal.',
     image: linkedInPostImage8,
     url: 'https://www.linkedin.com/posts/dr-alkesh-agrawal-0050a9172_shri-ramswaroop-memorial-university-launches-ugcPost-7530341545745563648-EIpo/?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACjyxsUBfA5NivwsczNDqZ4u31fv0Y2FwSQ'
   },
