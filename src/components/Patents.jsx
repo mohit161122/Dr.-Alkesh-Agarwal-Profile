@@ -1,5 +1,6 @@
 import  { useEffect, useState } from 'react';
 import './shared.css';
+import linkedInPostImage9 from '../assets/Linkdin-9.jpg';
 
 const indianPatents = [
   {
@@ -135,10 +136,12 @@ const ukPatents = [
 const designPatents = [
   {
     id: 1,
-    title: "IoT Based Garbage Bin with Alert",
+    title: "Design Patent–“IOT BASED GARBAGE BIN WITH ALERT SYSTEM” with Design No. 515230-001",
     number: "515230-001",
-    date: "08-10-2026"
-  }
+    image: linkedInPostImage9,
+    link: linkedInPostImage9,
+    date: "25-08-2026"
+  },
 ];
 
 const Patents = ({ defaultTab = 'indian' }) => {
@@ -296,6 +299,11 @@ const Patents = ({ defaultTab = 'indian' }) => {
                   <span className="patent-badge">Design Patent</span>
                   <span className="patent-count">#{patent.id}</span>
                 </div>
+                {patent.image && (
+                  <div className="patent-box-image">
+                    <img src={patent.image} alt={`${patent.title} certificate`} />
+                  </div>
+                )}
                 <h3 className="patent-box-title">{patent.title}</h3>
                 <div className="patent-box-divider"></div>
                 <div className="patent-box-details">
@@ -308,6 +316,13 @@ const Patents = ({ defaultTab = 'indian' }) => {
                     <span className="detail-text">{patent.date}</span>
                   </div>
                 </div>
+                {patent.link && (
+                  <div className="patent-link-section">
+                    <a href={patent.link} target="_blank" rel="noopener noreferrer" className="patent-read-btn">
+                      View Certificate
+                    </a>
+                  </div>
+                )}
               </div>
             ))}
           </div>
